@@ -1,0 +1,4 @@
+pytest
+pyyaml
+jinja2
+# ansible-lint  # optional - requires ansible to be installed
